@@ -1,0 +1,243 @@
+
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CLEAN SWEEP - Profesjonalne sprzątanie Warszawa</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Arial', sans-serif;
+        }
+
+        body {
+            background-color: #f8f9fa;
+            color: #333;
+            line-height: 1.6;
+        }
+
+        /* Nagłówek */
+        header {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 60px 20px;
+            text-align: center;
+        }
+
+        .logo {
+            font-size: 2.5em;
+            font-weight: bold;
+            margin-bottom: 10px;
+        }
+
+        .tagline {
+            font-size: 1.2em;
+            opacity: 0.9;
+            margin-bottom: 30px;
+        }
+
+        .cta-button {
+            display: inline-block;
+            background: #ff6b6b;
+            color: white;
+            padding: 15px 30px;
+            border-radius: 50px;
+            text-decoration: none;
+            font-weight: bold;
+            font-size: 1.1em;
+            transition: transform 0.3s;
+        }
+
+        .cta-button:hover {
+            transform: translateY(-3px);
+        }
+
+        /* Sekcja pakietów */
+        .packages {
+            padding: 80px 20px;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .section-title {
+            text-align: center;
+            margin-bottom: 50px;
+            font-size: 2.2em;
+            color: #444;
+        }
+
+        .packages-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+        }
+
+        .package-card {
+            background: white;
+            border-radius: 15px;
+            padding: 30px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+            text-align: center;
+            transition: transform 0.3s;
+        }
+
+        .package-card:hover {
+            transform: translateY(-10px);
+        }
+
+        .package-icon {
+            font-size: 2.5em;
+            margin-bottom: 20px;
+        }
+
+        .package-name {
+            font-size: 1.5em;
+            font-weight: bold;
+            margin-bottom: 15px;
+            color: #444;
+        }
+
+        .package-price {
+            font-size: 1.8em;
+            font-weight: bold;
+            color: #667eea;
+            margin-bottom: 20px;
+        }
+
+        .package-features {
+            list-style: none;
+            margin-bottom: 25px;
+            text-align: left;
+        }
+
+        .package-features li {
+            padding: 8px 0;
+            border-bottom: 1px solid #eee;
+        }
+
+        .package-features li:before {
+            content: "✓ ";
+            color: #4CAF50;
+            font-weight: bold;
+        }
+
+        /* Sekcja kontakt */
+        .contact {
+            background: #444;
+            color: white;
+            padding: 60px 20px;
+            text-align: center;
+        }
+
+        .contact-info {
+            font-size: 1.2em;
+            margin-bottom: 30px;
+        }
+
+        .social-links a {
+            color: white;
+            margin: 0 15px;
+            font-size: 1.5em;
+            text-decoration: none;
+        }
+
+        /* Responsywność */
+        @media (max-width: 768px) {
+            .packages-grid {
+                grid-template-columns: 1fr;
+            }
+            
+            .logo {
+                font-size: 2em;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Nagłówek -->
+    <header>
+        <div class="logo">CLEAN SWEEP</div>
+        <div class="tagline">Sprzątamy, jak dla siebie</div>
+        <a href="#packages" class="cta-button">Zamów sprzątanie</a>
+    </header>
+
+    <!-- Sekcja z pakietami -->
+    <section class="packages" id="packages">
+        <h2 class="section-title">Wybierz swój pakiet sprzątania</h2>
+        
+        <div class="packages-grid">
+            <!-- Pakiet Basic -->
+            <div class="package-card">
+                <div class="package-icon">🧹</div>
+                <div class="package-name">BASIC</div>
+                <div class="package-price">od 140 zł</div>
+                <ul class="package-features">
+                    <li>Mycie podłóg i odkurzanie</li>
+                    <li>Czyszczenie łazienki</li>
+                    <li>Mycie kuchennych blatów</li>
+                    <li>Wynoszenie śmieci</li>
+                    <li>Środki czystości w cenie</li>
+                </ul>
+                <a href="https://m.me/TwojaStronaFacebook" class="cta-button">Zamów</a>
+            </div>
+
+            <!-- Pakiet Standard -->
+            <div class="package-card">
+                <div class="package-icon">✨</div>
+                <div class="package-name">STANDARD</div>
+                <div class="package-price">od 180 zł</div>
+                <ul class="package-features">
+                    <li>Wszystko z pakietu BASIC</li>
+                    <li>Mycie okien i luster</li>
+                    <li>Czyszczenie mebli i półek</li>
+                    <li>Mycie sprzętów AGD</li>
+                    <li>Dezynfekcja łazienki</li>
+                </ul>
+                <a href="https://m.me/TwojaStronaFacebook" class="cta-button">Zamów</a>
+            </div>
+
+            <!-- Pakiet Premium -->
+            <div class="package-card">
+                <div class="package-icon">🏆</div>
+                <div class="package-name">PREMIUM</div>
+                <div class="package-price">od 240 zł</div>
+                <ul class="package-features">
+                    <li>Wszystko z pakietu STANDARD</li>
+                    <li>Mycie wnętrza lodówki</li>
+                    <li>Czyszczenie szaf i szafek</li>
+                    <li>Mycie żyrandoli i lamp</li>
+                    <li>Sprzątanie balkonu/tarasu</li>
+                </ul>
+                <a href="https://www.facebook.com/share/1D16VRuziW/?mibextid=wwXIfr" class="cta-button">Zamów</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sekcja kontakt -->
+    <section class="contact">
+        <div class="contact-info">
+            <p>📞 +48 578 809 695</p>
+            <p>✉️ сlean.sweep.war@gmail.com</p>
+            <p>📍 Warszawa i okolice</p>
+        </div>
+        <div class="social-links">
+            <a href="https://www.facebook.com/share/1D16VRuziW/?mibextid=wwXIfr">📘</a>
+            <a href="-">📷</a>
+        </div>
+    </section>
+
+    <script>
+        // Prosta walidacja formularza
+        document.querySelectorAll('.cta-button').forEach(button => {
+            button.addEventListener('click', function(e) {
+                e.preventDefault();
+                const packageName = this.closest('.package-card').querySelector('.package-name').textContent;
+                window.open(`https://m.me/TwojaStronaFacebook?text=Interesuje+mnie+pakiet+${encodeURIComponent(packageName)}`, '_blank');
+            });
+        });
+    </script>
+</body>
+</html>
